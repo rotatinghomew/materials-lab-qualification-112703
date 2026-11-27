@@ -1,0 +1,11 @@
+{
+  "serial": "b-04",
+  "issuer": "work",
+  "local_person": "W-17",
+  "site": "L4",
+  "scope": "bind",
+  "since": 0,
+  "until": 210,
+  "holder_key": "work-W-17.pub",
+  "public_key": "work.pub"
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "at": 20,
+    "kind": "预约",
+    "appointment": "X1",
+    "refs": [
+      "b-01",
+      "b-03"
+    ]
+  },
+  {
+    "at": 33,
+    "kind": "预约",
+    "appointment": "X2",
+    "refs": [
+      "b-04"
+    ]
+  },
+  {
+    "at": 65,
+    "kind": "停用",
+    "appointment": "X1",
+    "refs": [
+      "b-01"
+    ]
+  },
+  {
+    "at": 70,
+    "kind": "状态未响应",
+    "appointment": "X1",
+    "refs": [
+      "cal"
+    ]
+  },
+  {
+    "at": 90,
+    "kind": "到场",
+    "appointment": "X1",
+    "refs": [
+      "b-02",
+      "b-03"
+    ]
+  },
+  {
+    "at": 106,
+    "kind": "状态恢复",
+    "appointment": "X1",
+    "refs": [
+      "cal"
+    ]
+  },
+  {
+    "at": 132,
+    "kind": "到场",
+    "appointment": "X2",
+    "refs": [
+      "b-04"
+    ]
+  },
+  {
+    "at": 140,
+    "kind": "办理结束",
+    "appointment": "X2",
+    "refs": []
+  },
+  {
+    "at": 148,
+    "kind": "停用",
+    "appointment": "X2",
+    "refs": [
+      "b-04"
+    ]
+  }
+]

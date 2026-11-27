@@ -1,0 +1,47 @@
+[
+  {
+    "serial": "b-01",
+    "issuer": "cal",
+    "local_person": "C-07",
+    "site": "L4",
+    "scope": "cooperate",
+    "since": 0,
+    "until": 160
+  },
+  {
+    "serial": "b-02",
+    "issuer": "work",
+    "local_person": "W-16",
+    "site": "L4",
+    "scope": "cooperate",
+    "since": 0,
+    "until": 160
+  },
+  {
+    "serial": "b-03",
+    "issuer": "work",
+    "local_person": "W-17",
+    "site": "L4",
+    "scope": "cooperate",
+    "since": 0,
+    "until": 160
+  },
+  {
+    "serial": "b-04",
+    "issuer": "work",
+    "local_person": "W-17",
+    "site": "L4",
+    "scope": "bind",
+    "since": 0,
+    "until": 210
+  },
+  {
+    "serial": "b-05",
+    "issuer": "guest",
+    "local_person": "G-08",
+    "site": "L7",
+    "scope": "assist",
+    "since": 0,
+    "until": 260
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "X1",
+    "site": "L4",
+    "qualification": "cooperate",
+    "team": 2,
+    "start": 95
+  },
+  {
+    "id": "X2",
+    "site": "L4",
+    "qualification": "bind",
+    "team": 1,
+    "start": 150
+  },
+  {
+    "id": "X3",
+    "site": "L7",
+    "qualification": "assist",
+    "team": 1,
+    "start": 190
+  }
+]

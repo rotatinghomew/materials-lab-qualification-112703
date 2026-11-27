@@ -1,0 +1,11 @@
+{
+  "serial": "b-05",
+  "issuer": "guest",
+  "local_person": "G-08",
+  "site": "L7",
+  "scope": "assist",
+  "since": 0,
+  "until": 260,
+  "holder_key": "guest-G-08.pub",
+  "public_key": "guest.pub"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "issuer": "cal",
+    "local_person": "C-07",
+    "enrollment": "reg-87",
+    "groups": [
+      "mat"
+    ]
+  },
+  {
+    "issuer": "work",
+    "local_person": "W-16",
+    "enrollment": "reg-87",
+    "groups": [
+      "mat"
+    ]
+  },
+  {
+    "issuer": "work",
+    "local_person": "W-17",
+    "enrollment": "reg-91",
+    "groups": [
+      "mat"
+    ]
+  },
+  {
+    "issuer": "guest",
+    "local_person": "G-08",
+    "enrollment": "reg-95",
+    "groups": [
+      "glass"
+    ]
+  }
+]

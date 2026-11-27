@@ -1,0 +1,25 @@
+[
+  {
+    "id": "cal",
+    "kind": "培训",
+    "allowed": [
+      "bind",
+      "cooperate"
+    ]
+  },
+  {
+    "id": "work",
+    "kind": "雇主",
+    "allowed": [
+      "bind",
+      "cooperate"
+    ]
+  },
+  {
+    "id": "guest",
+    "kind": "雇主",
+    "allowed": [
+      "assist"
+    ]
+  }
+]

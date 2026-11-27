@@ -1,0 +1,11 @@
+{
+  "serial": "b-01",
+  "issuer": "cal",
+  "local_person": "C-07",
+  "site": "L4",
+  "scope": "cooperate",
+  "since": 0,
+  "until": 160,
+  "holder_key": "cal-C-07.pub",
+  "public_key": "cal.pub"
+}
